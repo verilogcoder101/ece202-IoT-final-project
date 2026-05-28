@@ -1,0 +1,6 @@
+attack_label,total_samples,detected_samples,detection_rate
+drift,121,98,0.8099173553719008
+normal,696,248,0.3563218390804598
+replay,81,81,1.0
+spike,21,21,1.0
+stuck,81,64,0.7901234567901234

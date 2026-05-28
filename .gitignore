@@ -1,0 +1,24 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables / API keys
+.env
+
+# Mac system files
+.DS_Store
+
+# VS Code local settings
+.vscode/
+
+# Optional: large/generated files
+# Uncomment these if you do NOT want to commit generated outputs
+# data/*.csv
+# results/
+# logs/
